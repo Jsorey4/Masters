@@ -30,30 +30,30 @@ def invitees_scrape():
 # invitees_scrape()
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~ Testing Area ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-string1 = "\u00c5berg"
+# string1 = "\u00c5berg"
 
-# print(string1)
+# # print(string1)
 
-# string1 = string1.replace("\u00c5", "A") # "\u00c5" is unicode for "Å"
+# # string1 = string1.replace("\u00c5", "A") # "\u00c5" is unicode for "Å"
 
-# print(string1)
+# # print(string1)
 
-string2 = "\u00f8uch"
+# string2 = "\u00f8uch"
 
-# print(string2)
+# # print(string2)
 
-# string2 = string2.replace("\u00f8", "o") # "\u00f8" is unicode for "ø"
+# # string2 = string2.replace("\u00f8", "o") # "\u00f8" is unicode for "ø"
 
-# print(string2)
+# # print(string2)
 
-string3 = string1 + " " + string2
+# string3 = string1 + " " + string2
 
-print(string3)
+# print(string3)
 
-string3 = string3.replace("\u00f8", "o").replace("\u00c5", "A")
+# string3 = string3.replace("\u00f8", "o").replace("\u00c5", "A")
 
-string4 = unicodedata.normalize('NFKD', string3).encode('ascii', 'ignore').decode('ascii')
+# string4 = unicodedata.normalize('NFKD', string3).encode('ascii', 'ignore').decode('ascii')
 
-print(string3, string4)
+# print(string3, string4)
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~ Testing Area ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
